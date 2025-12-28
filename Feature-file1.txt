@@ -2,3 +2,7 @@ echo "Task 1: Learn Git" > tasks.txt
 echo "Task 2: Build Todo App" >> tasks.txt
 git add tasks.txt
 git commit -m "Add tasks file with initial tasks"
+
+echo "Task 3: Push project to GitHub" >> tasks.txt
+git add tasks.txt
+git commit -m "Add third task"
